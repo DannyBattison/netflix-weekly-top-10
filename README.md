@@ -1,4 +1,4 @@
-![Last updated](https://img.shields.io/badge/Last%20updated-2026--11--18-blue)
+![Last updated](https://img.shields.io/badge/Last%20updated-2026--11--25-blue)
 
 # Netflix Weekly Charts Scraper
 
